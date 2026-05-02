@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #020408; margin: 0; overflow: hidden; }
+        .glow { text-shadow: 0 0 20px rgba(255, 255, 255, 0.2); }
+    </style>
+</head>
+<body>
+    <div class="min-h-screen text-gray-100 flex flex-col items-center justify-center p-4 relative font-sans select-none">
+        <!-- Background -->
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_#1e293b,_#020408)] opacity-90"></div>
+        
+        <div class="relative z-10 text-center">
+            <span class="text-blue-400 text-xs font-bold tracking-[0.4em] uppercase mb-8 block opacity-70">
+                Explore the Deep Unknown
+            </span>
+            
+            <h1 class="text-white text-7xl md:text-9xl font-extrabold tracking-[0.15em] uppercase mb-8 glow">
+                UNIVERSE
+            </h1>
+            
+            <div class="backdrop-blur-xl bg-white/[0.03] border border-white/10 rounded-2xl p-8 max-w-lg mx-auto shadow-2xl">
+                <p class="text-slate-400 leading-relaxed tracking-wide text-sm md:text-base">
+                    "In the vast ocean of stars, billions of celestial bodies flicker in silence, whispering stories of time and the mysteries of the void."
+                </p>
+            </div>
+
+            <div class="mt-12 flex justify-center gap-12 border-t border-white/5 pt-8 opacity-40">
+                <div class="text-center">
+                    <p class="text-[10px] tracking-widest uppercase mb-1">Observation</p>
+                    <p class="font-mono text-xs">93B Light Years</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-[10px] tracking-widest uppercase mb-1">Status</p>
+                    <p class="font-mono text-xs">Expanding</p>
+                </div>
+            </div>
+        </div>
+
+        <footer class="absolute bottom-8 z-10 text-center opacity-30">
+            <p class="text-[10px] tracking-[0.3em] uppercase">
+                System Visual Concept · 2026
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
